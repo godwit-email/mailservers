@@ -1455,36 +1455,6 @@
   }
  },
  {
-  "id": "goo.jp",
-  "name": "goo メールアドバンス",
-  "domains": [
-   "goo.jp"
-  ],
-  "imap": [
-   {
-    "host": "imap.mail.goo.jp",
-    "port": 993,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "smtp": [
-   {
-    "host": "smtp.mail.goo.jp",
-    "port": 465,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "helpUrl": "https://web.archive.org/web/20251118110504/https://mail.goo.ne.jp/howto/#app"
- },
- {
   "id": "googlemail.com",
   "name": "Google Mail",
   "domains": [
@@ -3305,54 +3275,6 @@
   "helpUrl": "https://confluence-public.open-xchange.com/display/OASC/OX+Cloud+%28OX+brand%29+endpoints"
  },
  {
-  "id": "pdx.edu",
-  "name": "Portland State University Mail",
-  "domains": [
-   "pdx.edu"
-  ],
-  "imap": [
-   {
-    "host": "psumail.pdx.edu",
-    "port": 993,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   },
-   {
-    "host": "psumail.pdx.edu",
-    "port": 587,
-    "security": "starttls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   }
-  ],
-  "smtp": [
-   {
-    "host": "mailhost.pdx.edu",
-    "port": 465,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   },
-   {
-    "host": "mailhost.pdx.edu",
-    "port": 587,
-    "security": "starttls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   }
-  ],
-  "helpUrl": "http://oit.pdx.edu/psu-email-settings-advanced-users"
- },
- {
   "id": "pobox.com",
   "name": "Pobox",
   "domains": [
@@ -3965,36 +3887,6 @@
    }
   ],
   "helpUrl": "https://www.strato.de/faq/mail/externes-e-mail-programm-mit-strato-e-mail-adresse-nutzen/"
- },
- {
-  "id": "studenti.univr.it",
-  "name": "Università degli Studi di Verona",
-  "domains": [
-   "studenti.univr.it"
-  ],
-  "imap": [
-   {
-    "host": "univr.mail.cineca.it",
-    "port": 993,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "smtp": [
-   {
-    "host": "univr.smtpauth.cineca.it",
-    "port": 465,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "helpUrl": "http://www.univr.it/documenti/Documento/allegati/allegati820269.pdf"
  },
  {
   "id": "t-online.de",
