@@ -1111,7 +1111,8 @@
   "name": "CenturyLink.net",
   "domains": [
    "centurylink.net",
-   "embarqmail.com"
+   "embarqmail.com",
+   "myctl.net"
   ],
   "imap": [
    {
@@ -2640,53 +2641,6 @@
     "auth": [
      "password-cleartext"
     ]
-   }
-  ]
- },
- {
-  "id": "goo.jp",
-  "name": "goo メールアドバンス",
-  "domains": [
-   "goo.jp"
-  ],
-  "imap": [
-   {
-    "host": "imap.mail.goo.jp",
-    "port": 993,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "smtp": [
-   {
-    "host": "smtp.mail.goo.jp",
-    "port": 465,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "helpUrl": "https://web.archive.org/web/20251118110504/https://mail.goo.ne.jp/howto/#app",
-  "shortName": "goo",
-  "pop3": [
-   {
-    "host": "pop.mail.goo.jp",
-    "port": 995,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "docs": [
-   {
-    "url": "https://web.archive.org/web/20251118110504/https://mail.goo.ne.jp/howto/#app"
    }
   ]
  },
@@ -5813,63 +5767,6 @@
   ]
  },
  {
-  "id": "pdx.edu",
-  "name": "Portland State University Mail",
-  "domains": [
-   "pdx.edu"
-  ],
-  "imap": [
-   {
-    "host": "psumail.pdx.edu",
-    "port": 993,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   },
-   {
-    "host": "psumail.pdx.edu",
-    "port": 587,
-    "security": "starttls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   }
-  ],
-  "smtp": [
-   {
-    "host": "mailhost.pdx.edu",
-    "port": 465,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   },
-   {
-    "host": "mailhost.pdx.edu",
-    "port": 587,
-    "security": "starttls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-encrypted"
-    ]
-   }
-  ],
-  "helpUrl": "http://oit.pdx.edu/psu-email-settings-advanced-users",
-  "shortName": "PSU Mail",
-  "docs": [
-   {
-    "url": "http://oit.pdx.edu/psu-email-settings-advanced-users",
-    "description": {
-     "en": "Portland State University Email Settings for Advanced Users"
-    }
-   }
-  ]
- },
- {
   "id": "po.wind.ne.jp",
   "name": "群馬インターネット",
   "domains": [
@@ -6256,62 +6153,6 @@
     "url": "https://www.ptd.net/support/email-communication/how-setup-your-email",
     "description": {
      "en": "How to set up your email"
-    }
-   }
-  ]
- },
- {
-  "id": "q.com",
-  "name": "Q.com",
-  "domains": [
-   "q.com"
-  ],
-  "imap": [
-   {
-    "host": "mail.q.com",
-    "port": 993,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "smtp": [
-   {
-    "host": "smtp.q.com",
-    "port": 587,
-    "security": "starttls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "helpUrl": "http://www.centurylink.com/help/index.php?assetid=239",
-  "shortName": "Q.com",
-  "pop3": [
-   {
-    "host": "mail.q.com",
-    "port": 995,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "docs": [
-   {
-    "url": "http://www.centurylink.com/help/index.php?assetid=239",
-    "description": {
-     "en": "CenturyLink | How to set up your email to go through POP3 and SMTP"
-    }
-   },
-   {
-    "url": "http://www.centurylink.com/help/index.php?assetid=239#qcom",
-    "description": {
-     "en": "CenturyLink | How to set up your email to go through POP3 and SMTP #Q.com"
     }
    }
   ]
@@ -6974,64 +6815,6 @@
   "docs": [
    {
     "url": "https://www.strato.de/faq/mail/externes-e-mail-programm-mit-strato-e-mail-adresse-nutzen/"
-   }
-  ]
- },
- {
-  "id": "studenti.univr.it",
-  "name": "Università degli Studi di Verona",
-  "domains": [
-   "studenti.univr.it"
-  ],
-  "imap": [
-   {
-    "host": "univr.mail.cineca.it",
-    "port": 993,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "smtp": [
-   {
-    "host": "univr.smtpauth.cineca.it",
-    "port": 465,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "helpUrl": "http://www.univr.it/documenti/Documento/allegati/allegati820269.pdf",
-  "shortName": "UniVR",
-  "pop3": [
-   {
-    "host": "univr.mail.cineca.it",
-    "port": 995,
-    "security": "tls",
-    "username": "%EMAILADDRESS%",
-    "auth": [
-     "password-cleartext"
-    ]
-   }
-  ],
-  "docs": [
-   {
-    "url": "http://www.univr.it/documenti/Documento/allegati/allegati820269.pdf",
-    "description": {
-     "en": "Configure Mozilla Thunderbird to access your University of Verona mailbox (instructions in Italian)",
-     "it": "Configura Mozilla Thunderbird per accedere alla tua casella dell'Università degli Studi di Verona"
-    }
-   },
-   {
-    "url": "http://www.univr.it/documenti/Documento/allegati/allegati030972.pdf",
-    "description": {
-     "en": "Technical specifications",
-     "it": "Specifiche tecniche"
-    }
    }
   ]
  },
